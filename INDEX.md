@@ -6,6 +6,12 @@ Each row uses a one-line subject taken from the report (first ITEM title). Lette
 
 ## Daily
 
+### December 2026
+
+| Date | Subject | Markdown | PDF |
+|------|---------|----------|-----|
+| 2026-12-01 | Hormuz — UKMTO Issues a Third Time-Late Attack Warning (228-26: Tanker Struck by Unknown Projectile 6 NM North of Khasab at 2018 UTC 27 NOV, Source "Master," No Casualties); IRGC Navy Claims Two More Tankers Hit Mines Off Musandam Early Tuesday, Then a Third (No UKMTO Match); Iran Has Blacklisted 26 Tugs; Army Deputy Commander: Troops "Awaiting the Order" | [daily/2026-12-01.md](./daily/2026-12-01.md) | [PDF](./daily/2026-12-01.pdf) |
+
 ### November 2026
 
 | Date | Subject | Markdown | PDF |
