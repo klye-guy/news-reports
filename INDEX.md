@@ -120,6 +120,12 @@ Each row uses a one-line subject taken from the report (first ITEM title). Lette
 
 ## IT & Cybersecurity Daily
 
+### December 2026
+
+| Date | Subject | Markdown | PDF |
+|------|---------|----------|-----|
+| 2026-12-01 | Anthropic Publishes Four Lattice-Cryptography Papers: a Quantum Quasi-Polynomial Algorithm Against Some Ring-/Module-LWE Problems (Theory Under ML-KEM/ML-DSA) That 21 Cryptographers Call "Galactic"; No Classical Speedup, No RSA Result; CIRG, UK NCSC, Cloudflare and Germany's BSI Weigh In | [it-daily/2026-12-01.md](./it-daily/2026-12-01.md) | [PDF](./it-daily/2026-12-01.pdf) |
+
 ### November 2026
 
 | Date | Subject | Markdown | PDF |
