@@ -10,6 +10,7 @@ Each row uses a one-line subject taken from the report (first ITEM title). Lette
 
 | Date | Subject | Markdown | PDF |
 |------|---------|----------|-----|
+| 2026-12-02 | Hormuz — IRGC Navy Now Claims Five Tankers Hit Mines Tuesday (Three in Daytime Statements, Two Overnight Near Khasab and in the Eastern Strait), Iran's Regular Navy Claims Two More; No UKMTO Match (Last Warning Still 228-26); IRGC Navy Official: "Clear, Specific ... Fully Operational Plans" to Break the Blockade, US Interests Included | [daily/2026-12-02.md](./daily/2026-12-02.md) | [PDF](./daily/2026-12-02.pdf) |
 | 2026-12-01 | Hormuz — UKMTO Issues a Third Time-Late Attack Warning (228-26: Tanker Struck by Unknown Projectile 6 NM North of Khasab at 2018 UTC 27 NOV, Source "Master," No Casualties); IRGC Navy Claims Two More Tankers Hit Mines Off Musandam Early Tuesday, Then a Third (No UKMTO Match); Iran Has Blacklisted 26 Tugs; Army Deputy Commander: Troops "Awaiting the Order" | [daily/2026-12-01.md](./daily/2026-12-01.md) | [PDF](./daily/2026-12-01.pdf) |
 
 ### November 2026
